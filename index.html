@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <meta
+    name="description"
+    content="The Wedding Invitation of Shebin Fayas &amp; Shahana Sherin — Sunday, 31 January 2027 (23 Sha'ban 1448 AH) at Charambadi, Chungam Club."
+  />
+  <meta property="og:title" content="Shebin Fayas &amp; Shahana Sherin — The Wedding Invitation" />
+  <meta
+    property="og:description"
+    content="With the blessings of our families, we joyfully invite you to celebrate the wedding of Shebin Fayas &amp; Shahana Sherin on Sunday, 31 January 2027 at Charambadi, Chungam Club."
+  />
+  <meta property="og:type" content="website" />
+  <title>Shebin Fayas &amp; Shahana Sherin | The Wedding Invitation</title>
+
+  <!-- Editorial Luxury & Classical Arabic Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="preload" as="image" href="assets/white-roses-bg.webp" />
+  <link rel="preload" as="image" href="assets/floral-corner.webp" />
+  <link rel="preload" as="image" href="assets/couple-closeup.webp" />
+  <link rel="preload" as="image" href="assets/couple-full.webp" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-splash-active">
+  <!-- Full-Viewport Soft Creamy White Roses Background Layer -->
+  <div class="roses-page-bg" aria-hidden="true"></div>
+
+  <!-- Subtle Floating Petals & Champagne Gold Sparkles Canvas -->
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- =========================================================
+       OPENING COVER: LUXURY ENVELOPE UNBOXING EXPERIENCE
+       ========================================================= -->
+  <section
+    id="opening-screen"
+    class="opening-screen unboxing-stage"
+    aria-label="Wedding Invitation Envelope Unboxing Cover"
+  >
+    <!-- Soft Botanical Shadow Backdrop & Sunlight Rays -->
+    <div class="unboxing-backdrop" aria-hidden="true">
+      <img src="assets/floral-corner.webp" alt="" class="shadow-flora shadow-flora-tr" />
+      <img src="assets/floral-corner.webp" alt="" class="shadow-flora shadow-flora-bl" />
+      <div class="sunlight-beam"></div>
+    </div>
+
+    <div class="unboxing-center-wrap">
+      <p class="youre-invited-label">You&rsquo;re invited</p>
+
+      <!-- Centered 3D Rectangular Envelope + Sliding Letter -->
+      <div class="envelope-wrapper" id="envelope-wrapper">
+        <div class="envelope-3d">
+          <!-- Back Wall Inside Pocket -->
+          <div class="env-back" aria-hidden="true"></div>
+
+          <!-- Sliding Wedding Letter Card Inside Envelope -->
+          <div class="env-letter" aria-hidden="true">
+            <div class="env-letter-inner">
+              <span class="letter-eyebrow">THE WEDDING INVITATION</span>
+              <p class="letter-script">Together Forever</p>
+              <p class="letter-names">SHEBIN FAYAS</p>
+              <span class="letter-amp">&amp;</span>
+              <p class="letter-names">SHAHANA SHERIN</p>
+              <div class="letter-divider"></div>
+              <p class="letter-date">31 JANUARY 2027 &bull; ٢٣ شعبان ١٤٤٨ هـ</p>
+              <p class="letter-venue">CHARAMBADI, CHUNGAM CLUB</p>
+            </div>
+          </div>
+
+          <!-- Front Envelope Pocket (Left, Right, Bottom Cotton-Paper Folds) -->
+          <div class="env-pocket-front" aria-hidden="true">
+            <div class="pocket-fold pocket-left"></div>
+            <div class="pocket-fold pocket-right"></div>
+            <div class="pocket-fold pocket-bottom"></div>
+          </div>
+
+          <!-- Top Overlapping V-Flap That Opens Upward in 3D -->
+          <div class="env-flap-top" aria-hidden="true"></div>
+
+          <!-- Wax Seal Button Pinned at the Flap Tip (S | S) -->
+          <button
+            id="open-invitation-btn"
+            type="button"
+            class="wax-seal-btn"
+            aria-label="Tap wax seal to open the wedding invitation of Shebin Fayas and Shahana Sherin"
+          >
+            <span class="wax-halo" aria-hidden="true"></span>
+            <svg class="wax-seal-svg" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <radialGradient id="waxGoldOuter" cx="38%" cy="32%" r="68%">
+                  <stop offset="0%" stop-color="#F7E8B8" />
+                  <stop offset="28%" stop-color="#DFC078" />
+                  <stop offset="65%" stop-color="#B99243" />
+                  <stop offset="90%" stop-color="#8F6B24" />
+                  <stop offset="100%" stop-color="#705118" />
+                </radialGradient>
+                <radialGradient id="waxGoldInner" cx="42%" cy="36%" r="64%">
+                  <stop offset="0%" stop-color="#FBF0CB" />
+                  <stop offset="42%" stop-color="#D7B56B" />
+                  <stop offset="82%" stop-color="#AC8437" />
+                  <stop offset="100%" stop-color="#825E1F" />
+                </radialGradient>
+                <linearGradient id="waxRimBevel" x1="15%" y1="10%" x2="85%" y2="90%">
+                  <stop offset="0%" stop-color="#FFF5D6" stop-opacity="0.9" />
+                  <stop offset="50%" stop-color="#C8A04F" stop-opacity="0.35" />
+                  <stop offset="100%" stop-color="#5E4212" stop-opacity="0.85" />
+                </linearGradient>
+                <filter id="waxDropShadow" x="-20%" y="-20%" width="140%" height="140%">
+                  <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#58431B" flood-opacity="0.36" />
+                  <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#3B2B0D" flood-opacity="0.22" />
+                </filter>
+              </defs>
+
+              <path
+                filter="url(#waxDropShadow)"
+                fill="url(#waxGoldOuter)"
+                d="M110 14
+                   C132 13, 152 21, 169 32
+                   C188 44, 204 64, 206 89
+                   C208 112, 202 136, 194 156
+                   C184 180, 163 196, 138 202
+                   C116 207, 94 207, 73 199
+                   C51 190, 32 175, 22 152
+                   C12 128, 13 98, 22 73
+                   C32 46, 52 29, 77 20
+                   C88 16, 99 14, 110 14 Z"
+              />
+              <path
+                fill="none"
+                stroke="url(#waxRimBevel)"
+                stroke-width="3.5"
+                d="M110 22
+                   C130 22, 148 29, 163 39
+                   C181 50, 195 68, 197 91
+                   C199 112, 193 133, 185 151
+                   C176 172, 158 187, 135 192
+                   C115 197, 96 196, 77 189
+                   C58 181, 41 167, 31 147
+                   C22 125, 23 98, 31 76
+                   C40 52, 58 36, 80 28
+                   C90 24, 100 22, 110 22 Z"
+              />
+              <circle cx="110" cy="110" r="68" fill="url(#waxGoldInner)" stroke="#8B6622" stroke-width="2" />
+              <circle cx="110" cy="110" r="64" fill="none" stroke="#F8E7B4" stroke-width="1.2" stroke-opacity="0.7" />
+            </svg>
+
+            <span class="wax-monogram" aria-hidden="true">
+              <span>S</span>
+              <span class="wax-divider">|</span>
+              <span>S</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <button type="button" class="tap-open-text-btn" id="tap-open-trigger">
+        TAP TO OPEN
+      </button>
+    </div>
+  </section>
+
+  <!-- Floating Replay Envelope Cover Pill -->
+  <header class="floating-controls" aria-label="Invitation Controls">
+    <button
+      id="replay-opening-btn"
+      type="button"
+      class="glass-pill-btn"
+      aria-label="Replay envelope opening"
+      title="View envelope cover"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l9 6 9-6M5 6h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z" />
+      </svg>
+      <span>Envelope</span>
+    </button>
+  </header>
+
+  <!-- =========================================================
+       MAIN DIGITAL WEDDING INVITATION (VIEW-ONLY LUXURY)
+       ========================================================= -->
+  <main id="main-invitation" class="main-invitation" tabindex="-1">
+    <!-- SECTION 1: EDITORIAL WHITE ROSE INVITATION CARD -->
+    <section id="invitation" class="section">
+      <div class="editorial-card editorial-hero-card reveal-on-scroll">
+        <div class="card-roses-layer" aria-hidden="true"></div>
+        <div class="stationery-inner-border" aria-hidden="true"></div>
+
+        <!-- Giant Translucent Champagne Monogram Watermarks -->
+        <span class="card-watermark card-watermark-tl" aria-hidden="true">S</span>
+        <span class="card-watermark card-watermark-br" aria-hidden="true">S</span>
+
+        <img src="assets/floral-corner.webp" alt="" class="card-floral card-floral-tl" aria-hidden="true" />
+        <img src="assets/floral-corner.webp" alt="" class="card-floral card-floral-tr" aria-hidden="true" />
+        <img src="assets/floral-corner.webp" alt="" class="card-floral card-floral-bl" aria-hidden="true" />
+        <img src="assets/floral-corner.webp" alt="" class="card-floral card-floral-br" aria-hidden="true" />
+
+        <div class="hero-content">
+          <div class="ornament-top" aria-hidden="true">
+            <svg width="110" height="22" viewBox="0 0 110 22" fill="none">
+              <path d="M5 11H42M68 11H105" stroke="#C5A059" stroke-width="0.9" stroke-opacity="0.7" />
+              <path d="M55 3L59 11L55 19L51 11L55 3Z" stroke="#C5A059" stroke-width="1" fill="#FCFBF7" />
+              <circle cx="45" cy="11" r="1.5" fill="#C5A059" />
+              <circle cx="65" cy="11" r="1.5" fill="#C5A059" />
+            </svg>
+          </div>
+
+          <h2 class="invitation-heading">THE WEDDING INVITATION</h2>
+          <p class="for-wedding-eyebrow">FOR THE WEDDING OF</p>
+
+          <p class="invitation-blessing">
+            With the blessings of our families, we joyfully invite you to celebrate the wedding of
+          </p>
+
+          <div class="couple-showcase">
+            <h1 class="couple-name editorial-ink">SHEBIN FAYAS</h1>
+
+            <div class="ampersand-wrap" aria-label="and">
+              <span class="ampersand-line" aria-hidden="true"></span>
+              <span class="luxury-ampersand">&amp;</span>
+              <span class="ampersand-line" aria-hidden="true"></span>
+            </div>
+
+            <h1 class="couple-name editorial-ink">SHAHANA SHERIN</h1>
+          </div>
+
+          <div class="floral-divider-wrap">
+            <img
+              src="assets/floral-divider.webp"
+              alt="White roses and champagne gold botanical divider"
+              class="floral-divider-img"
+            />
+          </div>
+
+          <div class="hero-venue-highlight">
+            <span class="micro-eyebrow">AT THE VENUE</span>
+            <p class="venue-title-display">CHARAMBADI, CHUNGAM CLUB</p>
+            <p class="hero-date-summary" data-bind="heroDateSummary">
+              SUNDAY &nbsp;|&nbsp; 31 JANUARY 2027 &nbsp;|&nbsp; 11:30 AM ONWARDS
+            </p>
+            <div class="arabic-date-block hero-arabic-date" dir="rtl" lang="ar">
+              <p class="arabic-gregorian" data-bind="arabicGregorian">الأحد، ٣١ يناير ٢٠٢٧م</p>
+              <p class="arabic-hijri" data-bind="arabicHijri">٢٣ شعبان ١٤٤٨ هـ</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: COUPLE PORTRAITS SHOWCASE (YOUR UPLOADED COUPLE IMAGES) -->
+    <section id="couple" class="section">
+      <div class="editorial-card reveal-on-scroll">
+        <div class="card-roses-layer card-roses-soft" aria-hidden="true"></div>
+        <div class="stationery-inner-border" aria-hidden="true"></div>
+
+        <div class="section-content-inner">
+          <span class="section-eyebrow">THE COUPLE</span>
+          <h2 class="section-title gold-foil-text">Two Hearts, One Promise</h2>
+          <p class="section-subtitle">
+            Together with our families, stepping hand in hand into a lifetime of love, grace, and barakah
+          </p>
+
+          <!-- Primary Couple Portrait Frame -->
+          <figure class="couple-hero-frame tilt-card">
+            <div class="portrait-arch couple-closeup-arch">
+              <img
+                src="assets/couple-closeup.webp"
+                alt="Shebin Fayas and Shahana Sherin smiling together"
+                class="portrait-img portrait-img-closeup"
+                loading="lazy"
+              />
+              <div class="portrait-soft-fade" aria-hidden="true"></div>
+            </div>
+            <figcaption class="couple-caption">
+              <span class="caption-script">Together Forever</span>
+              <span class="caption-names">SHEBIN FAYAS &amp; SHAHANA SHERIN</span>
+            </figcaption>
+          </figure>
+
+          <!-- Full-Length Couple Portrait Gallery Frame -->
+          <figure class="couple-secondary-frame tilt-card">
+            <div class="portrait-arch couple-full-arch">
+              <img
+                src="assets/couple-full.webp"
+                alt="Shebin Fayas and Shahana Sherin full portrait"
+                class="portrait-img portrait-img-full"
+                loading="lazy"
+              />
+              <div class="portrait-soft-fade" aria-hidden="true"></div>
+            </div>
+            <figcaption class="individual-caption">
+              <span class="individual-role">WITH THE BLESSINGS OF OUR FAMILIES</span>
+              <p class="individual-name gold-foil-text">SHEBIN &amp; SHAHANA</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SAVE THE DATE CALENDAR (JAN 31 & ARABIC HIJRI) + COUNTDOWN -->
+    <section id="date" class="section">
+      <div class="editorial-card reveal-on-scroll">
+        <div class="card-roses-layer" aria-hidden="true"></div>
+        <div class="stationery-inner-border" aria-hidden="true"></div>
+
+        <span class="card-watermark card-watermark-center" aria-hidden="true">S&amp;S</span>
+
+        <div class="section-content-inner">
+          <div class="save-date-lockup">
+            <span class="save-the-small">SAVE THE</span>
+            <h2 class="save-date-big">DATE</h2>
+          </div>
+
+          <p class="section-subtitle">
+            Mark this blessed day in your heart as we celebrate together
+          </p>
+
+          <!-- Architectural Date & Time Bar -->
+          <div class="date-architectural-grid" aria-label="Wedding Date and Time">
+            <div class="date-side">
+              <span class="date-meta-label">DAY</span>
+              <span class="date-meta-value" data-bind="dayName">SUNDAY</span>
+            </div>
+            <div class="date-center-pill">
+              <span class="date-month" data-bind="monthName">JANUARY</span>
+              <span class="date-day-num gold-foil-text" data-bind="dayNumber">31</span>
+              <span class="date-year" data-bind="yearNumber">2027</span>
+            </div>
+            <div class="date-side">
+              <span class="date-meta-label">TIME</span>
+              <span class="date-meta-value" data-bind="timeDisplay">11:30 AM</span>
+            </div>
+          </div>
+
+          <!-- Dedicated Arabic & Hijri Date Box -->
+          <div class="arabic-date-panel" dir="rtl" lang="ar" aria-label="Wedding Date in Arabic and Hijri Calendar">
+            <p class="arabic-gregorian-lg" data-bind="arabicGregorian">الأحد، ٣١ يناير ٢٠٢٧م</p>
+            <span class="arabic-panel-divider" aria-hidden="true"></span>
+            <p class="arabic-hijri-lg" data-bind="arabicHijri">٢٣ شعبان ١٤٤٨ هـ</p>
+          </div>
+
+          <!-- Editorial Mini Month Calendar (January 2027 with Heart around 31) -->
+          <div class="calendar-card" aria-label="Wedding Month Calendar">
+            <div class="calendar-header">
+              <span class="calendar-month-year" id="calendar-month-label">JANUARY 2027</span>
+            </div>
+            <div class="calendar-weekdays" aria-hidden="true">
+              <span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span>
+            </div>
+            <div class="calendar-days" id="calendar-days-grid"></div>
+          </div>
+
+          <!-- Live Countdown -->
+          <div class="countdown-grid" role="timer" aria-live="polite">
+            <div class="countdown-box">
+              <span id="cd-days" class="cd-value gold-foil-text">00</span>
+              <span class="cd-label">Days</span>
+            </div>
+            <div class="countdown-box">
+              <span id="cd-hours" class="cd-value gold-foil-text">00</span>
+              <span class="cd-label">Hours</span>
+            </div>
+            <div class="countdown-box">
+              <span id="cd-minutes" class="cd-value gold-foil-text">00</span>
+              <span class="cd-label">Minutes</span>
+            </div>
+            <div class="countdown-box">
+              <span id="cd-seconds" class="cd-value gold-foil-text">00</span>
+              <span class="cd-label">Seconds</span>
+            </div>
+          </div>
+          <p id="countdown-status" class="countdown-status" hidden></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: CELEBRATION TIMELINE -->
+    <section id="events" class="section">
+      <div class="glass-panel reveal-on-scroll">
+        <span class="section-eyebrow">CELEBRATION TIMELINE</span>
+        <h2 class="section-title gold-foil-text">Wedding Festivities</h2>
+        <p class="section-subtitle">
+          A graceful flow of prayers, joy, and cherished moments at Charambadi, Chungam Club
+        </p>
+
+        <div class="timeline-list">
+          <article class="timeline-card">
+            <div class="timeline-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                <circle cx="9.5" cy="13.5" r="5" />
+                <circle cx="14.5" cy="13.5" r="5" />
+                <path stroke-linecap="round" d="M12 4l1.2 2.4L16 7l-2 1.8.4 2.6-2.4-1.3-2.4 1.3.4-2.6L8 7l2.8-.6z" />
+              </svg>
+            </div>
+            <div class="timeline-details">
+              <span class="timeline-time" data-bind="event1Time">11:30 AM &mdash; 12:30 PM</span>
+              <h3 class="timeline-name" data-bind="event1Title">The Wedding Ceremony</h3>
+              <p class="timeline-desc" data-bind="event1Desc">
+                Sacred vows, prayers, and blessings as Shebin Fayas &amp; Shahana Sherin begin their lifelong journey together.
+              </p>
+              <span class="timeline-loc">CHARAMBADI, CHUNGAM CLUB</span>
+            </div>
+          </article>
+
+          <article class="timeline-card">
+            <div class="timeline-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 21h8m-4-4v4m-5-9a5 5 0 0 0 10 0V5H7v7Z" />
+                <path stroke-linecap="round" d="M10 3v2m4-2v2" />
+              </svg>
+            </div>
+            <div class="timeline-details">
+              <span class="timeline-time" data-bind="event2Time">12:30 PM &mdash; 02:30 PM</span>
+              <h3 class="timeline-name" data-bind="event2Title">Royal Wedding Feast</h3>
+              <p class="timeline-desc" data-bind="event2Desc">
+                A curated celebration banquet shared in warmth with family, elders, and beloved friends.
+              </p>
+              <span class="timeline-loc">CHARAMBADI, CHUNGAM CLUB</span>
+            </div>
+          </article>
+
+          <article class="timeline-card">
+            <div class="timeline-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l1.8 4.4L18.5 9l-4.7 1.6L12 15l-1.8-4.4L5.5 9l4.7-1.6L12 3Z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M18.5 16l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2Z" />
+              </svg>
+            </div>
+            <div class="timeline-details">
+              <span class="timeline-time" data-bind="event3Time">05:30 PM Onwards</span>
+              <h3 class="timeline-name" data-bind="event3Title">Evening Reception &amp; Portraits</h3>
+              <p class="timeline-desc" data-bind="event3Desc">
+                An intimate evening of heartfelt wishes, floral photo moments, and joyful togetherness.
+              </p>
+              <span class="timeline-loc">CHARAMBADI, CHUNGAM CLUB</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: VENUE & GOOGLE MAPS (VIEW-ONLY) -->
+    <section id="venue" class="section">
+      <div class="editorial-card editorial-card-compact reveal-on-scroll">
+        <div class="card-roses-layer card-roses-soft" aria-hidden="true"></div>
+        <div class="stationery-inner-border" aria-hidden="true"></div>
+
+        <div class="section-content-inner">
+          <span class="section-eyebrow">THE DESTINATION</span>
+          <h2 class="section-title gold-foil-text">Wedding Venue</h2>
+
+          <div class="venue-badge-box">
+            <div class="venue-pin-ring" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 1 1 13 0c0 5.4-6.5 11-6.5 11Z" />
+                <circle cx="12" cy="10" r="2.2" />
+              </svg>
+            </div>
+            <h3 class="venue-name-large">CHARAMBADI, CHUNGAM CLUB</h3>
+            <p class="venue-address-sub" data-bind="venueSubtext">
+              We look forward to welcoming you with warmth and hospitality at the venue.
+            </p>
+          </div>
+
+          <div class="map-frame-wrapper">
+            <iframe
+              id="venue-map-iframe"
+              class="venue-map-iframe"
+              title="Google Map for Charambadi, Chungam Club"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Charambadi%2C%20Chungam%20Club&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+          <div class="venue-actions">
+            <a
+              id="google-maps-link"
+              href="https://www.google.com/maps/search/?api=1&query=Charambadi%2C%20Chungam%20Club"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-luxury-primary"
+            >
+              <span class="btn-shimmer" aria-hidden="true"></span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 1 1 13 0c0 5.4-6.5 11-6.5 11Z" />
+                <circle cx="12" cy="10" r="2" />
+              </svg>
+              <span>View on Google Maps</span>
+            </a>
+          </div>
+
+          <div class="floral-divider-wrap floral-divider-small">
+            <img src="assets/floral-divider.webp" alt="" class="floral-divider-img" aria-hidden="true" />
+          </div>
+
+          <footer class="invitation-footer">
+            <p class="footer-tagline">FORMAL INVITATION &amp; CELEBRATION</p>
+            <p class="footer-names gold-foil-text">SHEBIN FAYAS &amp; SHAHANA SHERIN</p>
+            <p class="footer-venue">CHARAMBADI, CHUNGAM CLUB</p>
+          </footer>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       STICKY GLASS BOTTOM NAVIGATION BAR
+       ========================================================= -->
+  <nav class="bottom-nav" aria-label="Quick Section Navigation">
+    <a href="#invitation" class="bottom-nav-item active" data-section="invitation">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 21C12 21 4 14.5 4 8.8A4.8 4.8 0 0 1 12 5.7a4.8 4.8 0 0 1 8 3.1C20 14.5 12 21 12 21Z" />
+      </svg>
+      <span>Invite</span>
+    </a>
+    <a href="#couple" class="bottom-nav-item" data-section="couple">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <circle cx="9" cy="8" r="3" />
+        <circle cx="16" cy="9" r="2.5" />
+        <path stroke-linecap="round" d="M3.5 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5M14.5 19c.3-2.2 1.8-3.8 4-3.8 1.5 0 2.7.7 3.3 2" />
+      </svg>
+      <span>Couple</span>
+    </a>
+    <a href="#date" class="bottom-nav-item" data-section="date">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <rect x="3" y="5" width="18" height="16" rx="2" />
+        <path stroke-linecap="round" d="M16 3v4M8 3v4M3 10h18" />
+      </svg>
+      <span>Date</span>
+    </a>
+    <a href="#events" class="bottom-nav-item" data-section="events">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <circle cx="12" cy="13" r="8" />
+        <path stroke-linecap="round" d="M12 9v4l2.5 1.5M9.5 3h5" />
+      </svg>
+      <span>Events</span>
+    </a>
+    <a href="#venue" class="bottom-nav-item" data-section="venue">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 1 1 13 0c0 5.4-6.5 11-6.5 11Z" />
+        <circle cx="12" cy="10" r="2" />
+      </svg>
+      <span>Venue</span>
+    </a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
