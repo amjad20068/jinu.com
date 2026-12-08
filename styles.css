@@ -1014,6 +1014,10 @@ body:not(.is-splash-active) .floating-controls {
   margin: 0 auto;
 }
 
+.couple-secondary-portrait {
+  max-width: 440px;
+}
+
 .portrait-arch {
   position: relative;
   overflow: hidden;
@@ -1025,15 +1029,17 @@ body:not(.is-splash-active) .floating-controls {
   transition: transform 0.55s var(--ease-luxury), box-shadow 0.55s var(--ease-luxury);
 }
 
-.couple-landscape-frame {
-  aspect-ratio: 1024 / 819;
+.couple-landscape-frame,
+.couple-portrait-frame-2 {
+  width: 100%;
+  border-radius: 26px;
 }
 
 .portrait-img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: inherit;
+  height: auto;
+  display: block;
+  border-radius: 20px;
   transition: transform 1.2s var(--ease-luxury);
 }
 
