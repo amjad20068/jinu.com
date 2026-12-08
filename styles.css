@@ -1005,19 +1005,19 @@ body:not(.is-splash-active) .floating-controls {
    SECTION 2: COUPLE, GROOM & BRIDE PORTRAIT SHOWCASE
    ========================================================================== */
 .couple-hero-frame {
-  max-width: 400px;
+  max-width: 580px;
   margin: 0 auto clamp(28px, 5vw, 44px);
 }
 
 .couple-secondary-frame {
-  max-width: 430px;
+  max-width: 580px;
   margin: 0 auto;
 }
 
 .portrait-arch {
   position: relative;
   overflow: hidden;
-  border-radius: 220px 220px 26px 26px;
+  border-radius: 26px;
   border: 2px solid rgba(197, 160, 89, 0.44);
   padding: 8px;
   background: linear-gradient(180deg, #ffffff 0%, #faf5e7 100%);
@@ -1025,13 +1025,8 @@ body:not(.is-splash-active) .floating-controls {
   transition: transform 0.55s var(--ease-luxury), box-shadow 0.55s var(--ease-luxury);
 }
 
-.couple-closeup-arch {
-  aspect-ratio: 681 / 1024;
-}
-
-.couple-full-arch {
-  border-radius: 28px;
-  aspect-ratio: 950 / 1024;
+.couple-landscape-frame {
+  aspect-ratio: 1024 / 819;
 }
 
 .portrait-img {
