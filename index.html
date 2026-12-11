@@ -6,15 +6,15 @@
   <meta name="theme-color" content="#FFFFFF" />
   <meta
     name="description"
-    content="The Wedding Invitation of Shebin Fayas &amp; Shahana Sherin — Sunday, 31 January 2027 (23 Sha'ban 1448 AH) at Charambadi, Chungam Club."
+    content="The Wedding Invitation of Groom Name &amp; Bride Name — Sunday, 10 October 2027 (10 Jumada al-Ula 1449 AH) at Wedding Venue, Location."
   />
-  <meta property="og:title" content="Shebin Fayas &amp; Shahana Sherin — The Wedding Invitation" />
+  <meta property="og:title" content="Groom Name &amp; Bride Name — The Wedding Invitation" />
   <meta
     property="og:description"
-    content="With the blessings of our families, we joyfully invite you to celebrate the wedding of Shebin Fayas &amp; Shahana Sherin on Sunday, 31 January 2027 at Charambadi, Chungam Club."
+    content="With the blessings of our families, we joyfully invite you to celebrate the wedding of Groom Name &amp; Bride Name on Sunday, 10 October 2027."
   />
   <meta property="og:type" content="website" />
-  <title>Shebin Fayas &amp; Shahana Sherin | The Wedding Invitation</title>
+  <title>Groom Name &amp; Bride Name | The Wedding Invitation</title>
 
   <!-- Editorial Luxury & Classical Arabic Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -66,12 +66,12 @@
             <div class="env-letter-inner">
               <span class="letter-eyebrow">THE WEDDING INVITATION</span>
               <p class="letter-script">Together Forever</p>
-              <p class="letter-names">SHEBIN FAYAS</p>
+              <p class="letter-names" data-bind="groomName">GROOM NAME</p>
               <span class="letter-amp">&amp;</span>
-              <p class="letter-names">SHAHANA SHERIN</p>
+              <p class="letter-names" data-bind="brideName">BRIDE NAME</p>
               <div class="letter-divider"></div>
-              <p class="letter-date">31 JANUARY 2027 &bull; ٢٣ شعبان ١٤٤٨ هـ</p>
-              <p class="letter-venue">CHARAMBADI, CHUNGAM CLUB</p>
+              <p class="letter-date" data-bind="envelopeDate">10 OCTOBER 2027 &bull; ١٠ جمادى الأولى ١٤٤٩ هـ</p>
+              <p class="letter-venue" data-bind="venueName">WEDDING VENUE, LOCATION</p>
             </div>
           </div>
 
@@ -85,12 +85,12 @@
           <!-- Top Overlapping V-Flap That Opens Upward in 3D -->
           <div class="env-flap-top" aria-hidden="true"></div>
 
-          <!-- Wax Seal Button Pinned at the Flap Tip (S | S) -->
+          <!-- Wax Seal Button Pinned at the Flap Tip (G | B) -->
           <button
             id="open-invitation-btn"
             type="button"
             class="wax-seal-btn"
-            aria-label="Tap wax seal to open the wedding invitation of Shebin Fayas and Shahana Sherin"
+            aria-label="Tap wax seal to open the wedding invitation of Groom Name and Bride Name"
           >
             <span class="wax-halo" aria-hidden="true"></span>
             <svg class="wax-seal-svg" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -153,9 +153,9 @@
             </svg>
 
             <span class="wax-monogram" aria-hidden="true">
-              <span>S</span>
+              <span data-bind="monogramLeft">G</span>
               <span class="wax-divider">|</span>
-              <span>S</span>
+              <span data-bind="monogramRight">B</span>
             </span>
           </button>
         </div>
@@ -194,8 +194,8 @@
         <div class="stationery-inner-border" aria-hidden="true"></div>
 
         <!-- Giant Translucent Champagne Monogram Watermarks -->
-        <span class="card-watermark card-watermark-tl" aria-hidden="true">S</span>
-        <span class="card-watermark card-watermark-br" aria-hidden="true">S</span>
+        <span class="card-watermark card-watermark-tl" aria-hidden="true" data-bind="monogramLeft">G</span>
+        <span class="card-watermark card-watermark-br" aria-hidden="true" data-bind="monogramRight">B</span>
 
         <img src="assets/floral-corner.webp" alt="" class="card-floral card-floral-tl" aria-hidden="true" />
         <img src="assets/floral-corner.webp" alt="" class="card-floral card-floral-tr" aria-hidden="true" />
@@ -220,7 +220,7 @@
           </p>
 
           <div class="couple-showcase">
-            <h1 class="couple-name editorial-ink">SHEBIN FAYAS</h1>
+            <h1 class="couple-name editorial-ink" data-bind="groomName">GROOM NAME</h1>
 
             <div class="ampersand-wrap" aria-label="and">
               <span class="ampersand-line" aria-hidden="true"></span>
@@ -228,7 +228,7 @@
               <span class="ampersand-line" aria-hidden="true"></span>
             </div>
 
-            <h1 class="couple-name editorial-ink">SHAHANA SHERIN</h1>
+            <h1 class="couple-name editorial-ink" data-bind="brideName">BRIDE NAME</h1>
           </div>
 
           <div class="floral-divider-wrap">
@@ -241,13 +241,13 @@
 
           <div class="hero-venue-highlight">
             <span class="micro-eyebrow">AT THE VENUE</span>
-            <p class="venue-title-display">CHARAMBADI, CHUNGAM CLUB</p>
+            <p class="venue-title-display" data-bind="venueName">WEDDING VENUE, LOCATION</p>
             <p class="hero-date-summary" data-bind="heroDateSummary">
-              SUNDAY &nbsp;|&nbsp; 31 JANUARY 2027 &nbsp;|&nbsp; 11:30 AM ONWARDS
+              SUNDAY &nbsp;|&nbsp; 10 OCTOBER 2027 &nbsp;|&nbsp; 11:30 AM ONWARDS
             </p>
-            <div class="arabic-date-block hero-arabic-date" dir="rtl" lang="ar">
-              <p class="arabic-gregorian" data-bind="arabicGregorian">الأحد، ٣١ يناير ٢٠٢٧م</p>
-              <p class="arabic-hijri" data-bind="arabicHijri">٢٣ شعبان ١٤٤٨ هـ</p>
+            <div class="arabic-date-block hero-arabic-date" dir="rtl" lang="ar" data-arabic-date>
+              <p class="arabic-gregorian" data-bind="arabicGregorian">الأحد، ١٠ أكتوبر ٢٠٢٧م</p>
+              <p class="arabic-hijri" data-bind="arabicHijri">١٠ جمادى الأولى ١٤٤٩ هـ</p>
             </div>
           </div>
         </div>
@@ -271,8 +271,8 @@
           <figure class="couple-hero-frame tilt-card">
             <div class="portrait-arch couple-landscape-frame">
               <img
-                src="assets/couple-1.webp"
-                alt="Shebin Fayas and Shahana Sherin together"
+                src="assets/couple-1.webp?v=4"
+                alt="Groom Name and Bride Name together"
                 class="portrait-img portrait-img-full"
                 loading="lazy"
               />
@@ -280,7 +280,7 @@
             </div>
             <figcaption class="couple-caption">
               <span class="caption-script">Together Forever</span>
-              <span class="caption-names">SHEBIN FAYAS &amp; SHAHANA SHERIN</span>
+              <span class="caption-names" data-bind="coupleFull">GROOM NAME &amp; BRIDE NAME</span>
             </figcaption>
           </figure>
 
@@ -288,8 +288,8 @@
           <figure class="couple-secondary-frame couple-secondary-portrait tilt-card">
             <div class="portrait-arch couple-portrait-frame-2">
               <img
-                src="assets/couple-2.webp?v=3"
-                alt="Shebin Fayas and Shahana Sherin portrait"
+                src="assets/couple-2.webp?v=4"
+                alt="Groom Name and Bride Name portrait"
                 class="portrait-img portrait-img-closeup"
                 loading="lazy"
               />
@@ -297,20 +297,20 @@
             </div>
             <figcaption class="individual-caption">
               <span class="individual-role">WITH THE BLESSINGS OF OUR FAMILIES</span>
-              <p class="individual-name gold-foil-text">SHEBIN &amp; SHAHANA</p>
+              <p class="individual-name gold-foil-text" data-bind="coupleShortNames">GROOM &amp; BRIDE</p>
             </figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 3: SAVE THE DATE CALENDAR (JAN 31 & ARABIC HIJRI) + COUNTDOWN -->
+    <!-- SECTION 3: SAVE THE DATE CALENDAR (DEMO DATE & ARABIC HIJRI) + COUNTDOWN -->
     <section id="date" class="section">
       <div class="editorial-card reveal-on-scroll">
         <div class="card-roses-layer" aria-hidden="true"></div>
         <div class="stationery-inner-border" aria-hidden="true"></div>
 
-        <span class="card-watermark card-watermark-center" aria-hidden="true">S&amp;S</span>
+        <span class="card-watermark card-watermark-center" aria-hidden="true" data-bind="monogramPair">G&amp;B</span>
 
         <div class="section-content-inner">
           <div class="save-date-lockup">
@@ -329,8 +329,8 @@
               <span class="date-meta-value" data-bind="dayName">SUNDAY</span>
             </div>
             <div class="date-center-pill">
-              <span class="date-month" data-bind="monthName">JANUARY</span>
-              <span class="date-day-num gold-foil-text" data-bind="dayNumber">31</span>
+              <span class="date-month" data-bind="monthName">OCTOBER</span>
+              <span class="date-day-num gold-foil-text" data-bind="dayNumber">10</span>
               <span class="date-year" data-bind="yearNumber">2027</span>
             </div>
             <div class="date-side">
@@ -340,16 +340,16 @@
           </div>
 
           <!-- Dedicated Arabic & Hijri Date Box -->
-          <div class="arabic-date-panel" dir="rtl" lang="ar" aria-label="Wedding Date in Arabic and Hijri Calendar">
-            <p class="arabic-gregorian-lg" data-bind="arabicGregorian">الأحد، ٣١ يناير ٢٠٢٧م</p>
+          <div class="arabic-date-panel" dir="rtl" lang="ar" aria-label="Wedding Date in Arabic and Hijri Calendar" data-arabic-date>
+            <p class="arabic-gregorian-lg" data-bind="arabicGregorian">الأحد، ١٠ أكتوبر ٢٠٢٧م</p>
             <span class="arabic-panel-divider" aria-hidden="true"></span>
-            <p class="arabic-hijri-lg" data-bind="arabicHijri">٢٣ شعبان ١٤٤٨ هـ</p>
+            <p class="arabic-hijri-lg" data-bind="arabicHijri">١٠ جمادى الأولى ١٤٤٩ هـ</p>
           </div>
 
-          <!-- Editorial Mini Month Calendar (January 2027 with Heart around 31) -->
+          <!-- Editorial Mini Month Calendar (October 2027 with Heart around 10) -->
           <div class="calendar-card" aria-label="Wedding Month Calendar">
             <div class="calendar-header">
-              <span class="calendar-month-year" id="calendar-month-label">JANUARY 2027</span>
+              <span class="calendar-month-year" id="calendar-month-label">OCTOBER 2027</span>
             </div>
             <div class="calendar-weekdays" aria-hidden="true">
               <span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span>
@@ -387,7 +387,7 @@
         <span class="section-eyebrow">CELEBRATION TIMELINE</span>
         <h2 class="section-title gold-foil-text">Wedding Festivities</h2>
         <p class="section-subtitle">
-          A graceful flow of prayers, joy, and cherished moments at Charambadi, Chungam Club
+          A graceful flow of prayers, joy, and cherished moments at the wedding venue
         </p>
 
         <div class="timeline-list">
@@ -403,9 +403,9 @@
               <span class="timeline-time" data-bind="event1Time">11:30 AM &mdash; 12:30 PM</span>
               <h3 class="timeline-name" data-bind="event1Title">The Wedding Ceremony</h3>
               <p class="timeline-desc" data-bind="event1Desc">
-                Sacred vows, prayers, and blessings as Shebin Fayas &amp; Shahana Sherin begin their lifelong journey together.
+                Sacred vows, prayers, and blessings as Groom Name &amp; Bride Name begin their lifelong journey together.
               </p>
-              <span class="timeline-loc">CHARAMBADI, CHUNGAM CLUB</span>
+              <span class="timeline-loc" data-bind="venueName">WEDDING VENUE, LOCATION</span>
             </div>
           </article>
 
@@ -422,7 +422,7 @@
               <p class="timeline-desc" data-bind="event2Desc">
                 A curated celebration banquet shared in warmth with family, elders, and beloved friends.
               </p>
-              <span class="timeline-loc">CHARAMBADI, CHUNGAM CLUB</span>
+              <span class="timeline-loc" data-bind="venueName">WEDDING VENUE, LOCATION</span>
             </div>
           </article>
 
@@ -439,7 +439,7 @@
               <p class="timeline-desc" data-bind="event3Desc">
                 An intimate evening of heartfelt wishes, floral photo moments, and joyful togetherness.
               </p>
-              <span class="timeline-loc">CHARAMBADI, CHUNGAM CLUB</span>
+              <span class="timeline-loc" data-bind="venueName">WEDDING VENUE, LOCATION</span>
             </div>
           </article>
         </div>
@@ -463,9 +463,9 @@
                 <circle cx="12" cy="10" r="2.2" />
               </svg>
             </div>
-            <h3 class="venue-name-large">CHARAMBADI, CHUNGAM CLUB</h3>
+            <h3 class="venue-name-large" data-bind="venueName">WEDDING VENUE, LOCATION</h3>
             <p class="venue-address-sub" data-bind="venueSubtext">
-              We look forward to welcoming you with warmth and hospitality at the venue.
+              Tap below to preview the interactive location map and directions to the wedding venue.
             </p>
           </div>
 
@@ -473,10 +473,10 @@
             <iframe
               id="venue-map-iframe"
               class="venue-map-iframe"
-              title="Google Map for Charambadi, Chungam Club"
+              title="Google Map for Wedding Venue"
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"
-              src="https://maps.google.com/maps?q=Charambadi%2C%20Chungam%20Club&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              src="https://maps.google.com/maps?q=Kochi%2C%20Kerala&t=&z=12&ie=UTF8&iwloc=&output=embed"
               allowfullscreen
             ></iframe>
           </div>
@@ -484,7 +484,7 @@
           <div class="venue-actions">
             <a
               id="google-maps-link"
-              href="https://www.google.com/maps/search/?api=1&query=Charambadi%2C%20Chungam%20Club"
+              href="https://www.google.com/maps/search/?api=1&query=Kochi%2C%20Kerala"
               target="_blank"
               rel="noopener noreferrer"
               class="btn-luxury-primary"
@@ -504,8 +504,8 @@
 
           <footer class="invitation-footer">
             <p class="footer-tagline">FORMAL INVITATION &amp; CELEBRATION</p>
-            <p class="footer-names gold-foil-text">SHEBIN FAYAS &amp; SHAHANA SHERIN</p>
-            <p class="footer-venue">CHARAMBADI, CHUNGAM CLUB</p>
+            <p class="footer-names gold-foil-text" data-bind="coupleFull">GROOM NAME &amp; BRIDE NAME</p>
+            <p class="footer-venue" data-bind="venueName">WEDDING VENUE, LOCATION</p>
           </footer>
         </div>
       </div>

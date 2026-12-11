@@ -1,31 +1,36 @@
 /**
  * ============================================================================
- * EDITORIAL PURE WHITE ROSE WEDDING INVITATION — ANIMATIONS & CONFIG
- * Groom: SHEBIN FAYAS
- * Bride: SHAHANA SHERIN
- * Venue: CHARAMBADI, CHUNGAM CLUB
+ * EDITORIAL PURE WHITE ROSE WEDDING INVITATION — DEMO TEMPLATE CONFIG
+ * Groom: GROOM NAME
+ * Bride: BRIDE NAME
+ * Venue: WEDDING VENUE, LOCATION
  * ============================================================================
  */
 
-/* EDITABLE PLACEHOLDERS — Update date, time, events, and venue query here */
+/* EDITABLE DEMO PLACEHOLDERS — Update couple names, date, time, events, and map query here */
 const WEDDING_CONFIG = {
-  groomName: 'SHEBIN FAYAS',
-  brideName: 'SHAHANA SHERIN',
-  venueName: 'CHARAMBADI, CHUNGAM CLUB',
-  venueSubtext: 'We look forward to welcoming you with warmth and hospitality at the venue.',
-  mapsQuery: 'Charambadi, Chungam Club',
+  groomName: 'GROOM NAME',
+  brideName: 'BRIDE NAME',
+  coupleShortNames: 'GROOM & BRIDE',
+  monogramLeft: 'G',
+  monogramRight: 'B',
+  venueName: 'WEDDING VENUE, LOCATION',
+  venueSubtext: 'Tap below to preview the interactive location map and directions to the wedding venue.',
+  mapsQuery: 'Kochi, Kerala',
+  showArabicDate: true,
 
   // Editable Wedding Date & Time (ISO 8601 format with timezone offset)
-  dateTimeISO: '2027-01-31T11:30:00+05:30',
+  dateTimeISO: '2027-10-10T11:30:00+05:30',
   display: {
     dayName: 'SUNDAY',
-    monthName: 'JANUARY',
-    dayNumber: '31',
+    monthName: 'OCTOBER',
+    dayNumber: '10',
     yearNumber: '2027',
     timeDisplay: '11:30 AM',
-    heroDateSummary: 'SUNDAY \u00A0|\u00A0 31 JANUARY 2027 \u00A0|\u00A0 11:30 AM ONWARDS',
-    arabicGregorian: 'الأحد، ٣١ يناير ٢٠٢٧م',
-    arabicHijri: '٢٣ شعبان ١٤٤٨ هـ',
+    heroDateSummary: 'SUNDAY \u00A0|\u00A0 10 OCTOBER 2027 \u00A0|\u00A0 11:30 AM ONWARDS',
+    envelopeDate: '10 OCTOBER 2027 \u2022 ١٠ جمادى الأولى ١٤٤٩ هـ',
+    arabicGregorian: 'الأحد، ١٠ أكتوبر ٢٠٢٧م',
+    arabicHijri: '١٠ جمادى الأولى ١٤٤٩ هـ',
   },
 
   // Editable Celebration Timeline Placeholders
@@ -33,7 +38,7 @@ const WEDDING_CONFIG = {
     event1Time: '11:30 AM — 12:30 PM',
     event1Title: 'The Wedding Ceremony',
     event1Desc:
-      'Sacred vows, prayers, and blessings as Shebin Fayas & Shahana Sherin begin their lifelong journey together.',
+      'Sacred vows, prayers, and blessings as Groom Name & Bride Name begin their lifelong journey together.',
 
     event2Time: '12:30 PM — 02:30 PM',
     event2Title: 'Royal Wedding Feast',
@@ -51,9 +56,18 @@ const WEDDING_CONFIG = {
    BIND EDITABLE PLACEHOLDERS TO DOM
    ========================================================================== */
 function hydrateEditablePlaceholders() {
+  const coupleFull = `${WEDDING_CONFIG.groomName} & ${WEDDING_CONFIG.brideName}`;
   const bindings = {
     ...WEDDING_CONFIG.display,
     ...WEDDING_CONFIG.events,
+    groomName: WEDDING_CONFIG.groomName,
+    brideName: WEDDING_CONFIG.brideName,
+    coupleFull,
+    coupleShortNames: WEDDING_CONFIG.coupleShortNames,
+    monogramLeft: WEDDING_CONFIG.monogramLeft,
+    monogramRight: WEDDING_CONFIG.monogramRight,
+    monogramPair: `${WEDDING_CONFIG.monogramLeft}&${WEDDING_CONFIG.monogramRight}`,
+    venueName: WEDDING_CONFIG.venueName,
     venueSubtext: WEDDING_CONFIG.venueSubtext,
   };
 
@@ -64,12 +78,16 @@ function hydrateEditablePlaceholders() {
     }
   });
 
+  document.querySelectorAll('[data-arabic-date]').forEach((el) => {
+    el.hidden = !WEDDING_CONFIG.showArabicDate;
+  });
+
   const encodedVenue = encodeURIComponent(WEDDING_CONFIG.mapsQuery);
   const mapIframe = document.getElementById('venue-map-iframe');
   const mapLink = document.getElementById('google-maps-link');
 
   if (mapIframe) {
-    mapIframe.src = `https://maps.google.com/maps?q=${encodedVenue}&t=&z=14&ie=UTF8&iwloc=&output=embed`;
+    mapIframe.src = `https://maps.google.com/maps?q=${encodedVenue}&t=&z=12&ie=UTF8&iwloc=&output=embed`;
   }
   if (mapLink) {
     mapLink.href = `https://www.google.com/maps/search/?api=1&query=${encodedVenue}`;
