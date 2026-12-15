@@ -1,44 +1,44 @@
 /**
  * ============================================================================
- * EDITORIAL PURE WHITE ROSE WEDDING INVITATION — DEMO TEMPLATE CONFIG
- * Groom: GROOM NAME
- * Bride: BRIDE NAME
- * Venue: WEDDING VENUE, LOCATION
+ * EDITORIAL PURE WHITE ROSE WEDDING INVITATION — CONFIG & ANIMATIONS
+ * Groom: SHEBIN FAYAS
+ * Bride: SHAHANA SHERIN
+ * Venue: CHARAMBADI, CHUNGAM CLUB
  * ============================================================================
  */
 
-/* EDITABLE DEMO PLACEHOLDERS — Update couple names, date, time, events, and map query here */
+/* EDITABLE CONFIGURATION — Couple names, date, time, events, and map query */
 const WEDDING_CONFIG = {
-  groomName: 'GROOM NAME',
-  brideName: 'BRIDE NAME',
-  coupleShortNames: 'GROOM & BRIDE',
-  monogramLeft: 'G',
-  monogramRight: 'B',
-  venueName: 'WEDDING VENUE, LOCATION',
-  venueSubtext: 'Tap below to preview the interactive location map and directions to the wedding venue.',
-  mapsQuery: 'Kochi, Kerala',
+  groomName: 'SHEBIN FAYAS',
+  brideName: 'SHAHANA SHERIN',
+  coupleShortNames: 'SHEBIN & SHAHANA',
+  monogramLeft: 'S',
+  monogramRight: 'S',
+  venueName: 'CHARAMBADI, CHUNGAM CLUB',
+  venueSubtext: 'We look forward to welcoming you with warmth and hospitality at the venue.',
+  mapsQuery: 'Charambadi, Chungam Club',
   showArabicDate: true,
 
-  // Editable Wedding Date & Time (ISO 8601 format with timezone offset)
-  dateTimeISO: '2027-10-10T11:30:00+05:30',
+  // Wedding Date & Time (ISO 8601 format with timezone offset)
+  dateTimeISO: '2027-01-31T11:30:00+05:30',
   display: {
     dayName: 'SUNDAY',
-    monthName: 'OCTOBER',
-    dayNumber: '10',
+    monthName: 'JANUARY',
+    dayNumber: '31',
     yearNumber: '2027',
     timeDisplay: '11:30 AM',
-    heroDateSummary: 'SUNDAY \u00A0|\u00A0 10 OCTOBER 2027 \u00A0|\u00A0 11:30 AM ONWARDS',
-    envelopeDate: '10 OCTOBER 2027 \u2022 ١٠ جمادى الأولى ١٤٤٩ هـ',
-    arabicGregorian: 'الأحد، ١٠ أكتوبر ٢٠٢٧م',
-    arabicHijri: '١٠ جمادى الأولى ١٤٤٩ هـ',
+    heroDateSummary: 'SUNDAY \u00A0|\u00A0 31 JANUARY 2027 \u00A0|\u00A0 11:30 AM ONWARDS',
+    envelopeDate: '31 JANUARY 2027 \u2022 ٢٣ شعبان ١٤٤٨ هـ',
+    arabicGregorian: 'الأحد، ٣١ يناير ٢٠٢٧م',
+    arabicHijri: '٢٣ شعبان ١٤٤٨ هـ',
   },
 
-  // Editable Celebration Timeline Placeholders
+  // Celebration Timeline
   events: {
     event1Time: '11:30 AM — 12:30 PM',
     event1Title: 'The Wedding Ceremony',
     event1Desc:
-      'Sacred vows, prayers, and blessings as Groom Name & Bride Name begin their lifelong journey together.',
+      'Sacred vows, prayers, and blessings as Shebin Fayas & Shahana Sherin begin their lifelong journey together.',
 
     event2Time: '12:30 PM — 02:30 PM',
     event2Title: 'Royal Wedding Feast',
@@ -87,7 +87,7 @@ function hydrateEditablePlaceholders() {
   const mapLink = document.getElementById('google-maps-link');
 
   if (mapIframe) {
-    mapIframe.src = `https://maps.google.com/maps?q=${encodedVenue}&t=&z=12&ie=UTF8&iwloc=&output=embed`;
+    mapIframe.src = `https://maps.google.com/maps?q=${encodedVenue}&t=&z=14&ie=UTF8&iwloc=&output=embed`;
   }
   if (mapLink) {
     mapLink.href = `https://www.google.com/maps/search/?api=1&query=${encodedVenue}`;
